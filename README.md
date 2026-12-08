@@ -7,6 +7,7 @@ A small, JavaScript-free Jekyll catalog for Neural Smith tools, published at <ht
 | Project | Description |
 |---------|-------------|
 | **[Print Creator](https://github.com/neural-smith/print-creator)** | Photo-layout and print-export application for Linux |
+| **[HyTail](https://github.com/neural-smith/HyTail)** | Private TCP/UDP bridges for games and other services using Tailcat |
 | **[Flatpak Repository](https://github.com/neural-smith/flatpak-repo)** | Self-hosted AetherPak Flatpak repository |
 | **[Organization Website](https://github.com/neural-smith/neural-smith.github.io)** | This site |
 
