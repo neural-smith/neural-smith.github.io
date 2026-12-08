@@ -42,10 +42,30 @@
     - Open source
   links:
     - text: Flatpak (auto-updating)
-      url: https://neural-smith.github.io/flatpak-repo/refs/org.neural_smith.HyTail-stable.flatpakref
+      url: https://neural-smith.github.io/flatpak-repo/org.neural_smith.PrintCreator.flatpakref
     - text: Flatpak Repository
       url: https://neural-smith.github.io/flatpak-repo/
-    - text: Releases (Flatpak, ZIP, APK)
+    - text: Download for Linux (Flatpak, AppImage, binary)
+      url: https://github.com/neural-smith/print-creator/releases
+    - text: Source code
+      url: https://github.com/neural-smith/print-creator
+- name: HyTail
+  initials: HT
+  category: Networking
+  description: >-
+    Private TCP/UDP bridges for games and other services using Tailcat.
+    Presets for Hytale, Minecraft, and Terraria with automatic invitation
+    detection and connection diagnostics.
+  platforms:
+    - Linux
+    - Windows
+    - Android
+  technologies:
+    - Rust
+    - Go
+    - Open source
+  links:
+    - text: Releases (ZIP, AppImage, APK)
       url: https://github.com/neural-smith/HyTail/releases
     - text: Source code
       url: https://github.com/neural-smith/HyTail
