@@ -42,7 +42,7 @@
     - Open source
   links:
     - text: Flatpak (auto-updating)
-      url: https://neural-smith.github.io/flatpak-repo/org.neural_smith.HyTail.flatpakref
+      url: https://neural-smith.github.io/flatpak-repo/refs/org.neural_smith.HyTail-stable.flatpakref
     - text: Flatpak Repository
       url: https://neural-smith.github.io/flatpak-repo/
     - text: Releases (Flatpak, ZIP, APK)
